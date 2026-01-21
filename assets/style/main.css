@@ -1,0 +1,89 @@
+   .navbar{
+      background-color: cornflowerblue;
+      padding: 15px 30px;
+    }
+    .nav-menu{
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+    .nav-link{
+      color: white;
+      text-decoration: none;
+      font-size: 30px;
+    }
+    .nav-link:hover{
+      background-color: white;
+      padding: 20px 25px;
+      border-radius: 25px;
+        color: black;
+    }
+    .signup-btn{
+      border-radius: 35px;
+      background-color: fuchsia;
+      color: black;
+      padding: 15px 20px;
+      font-style: italic;
+      cursor:pointer;
+    }
+     main{
+        background-color: aqua;
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 1000px;
+    }
+    h1{
+        padding: 10px;
+     text-align: center;
+        color: red;
+        text-decoration: underline;
+    }
+    .hero-image{
+        background-image: url("../../industries/assets/images/notebook-2178656_1280.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 540px;
+        border-radius: 15px;
+
+    }
+    .hero-text{
+        font-weight: bold;
+        font-size: 36px;
+        text-align: center;
+        color: white;
+        position: relative;
+        top: 56%;
+    }
+    .Content{
+        background-color: white;
+        color: black;
+        padding: 20px;
+        border-radius: 20px;
+        margin-top: 10px;
+    }
+    p{
+        margin-bottom: 25px;
+        border-radius: 15px;
+        color: blue;
+        padding: 10px;
+    }
+    .content h1{
+        background-color: white;
+        color: black;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    footer{
+        font-weight: bold;
+        color: red;
+    }
+    .youtube{
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+    iframe{
+        width: 100%;
+    }
